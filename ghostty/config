@@ -1,0 +1,23 @@
+# ===== 分屏快捷键 =====
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+
+# ===== 窗口导航 (Cmd+Shift+H/J/K/L) =====
+keybind = cmd+shift+h=goto_split:left
+keybind = cmd+shift+j=goto_split:down
+keybind = cmd+shift+k=goto_split:up
+keybind = cmd+shift+l=goto_split:right
+
+# ===== 调整大小 (Cmd+Ctrl+H/J/K/L) =====
+keybind = cmd+ctrl+h=resize_split:left,20
+keybind = cmd+ctrl+l=resize_split:right,20
+keybind = cmd+ctrl+k=resize_split:up,20
+keybind = cmd+ctrl+j=resize_split:down,20
+
+# ===== 缩放/关闭 =====
+keybind = cmd+shift+z=toggle_split_zoom
+keybind = cmd+w=close_surface
+
+# ===== 主题 =====
+theme = light:GitHub Light Default,dark:GitHub Dark Default
+window-theme = auto

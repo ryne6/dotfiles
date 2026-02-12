@@ -1,0 +1,23 @@
+[user]
+	name = xuheng
+	email = ob12564@163.com
+[safe]
+	directory = /opt/homebrew
+	directory = /opt/homebrew
+	directory = /opt/homebrew
+[http]
+	sslVerify = false
+	postBuffer = 524288000
+	lowSpeedLimit = 0
+	lowSpeedTime = 999999
+[pull]
+	rebase = true
+[https]
+	sslVerify = true
+
+
+[includeIf "gitdir:/Users/x/Desktop/qc/"]
+  path = /Users/x/Desktop/qc/.gitconfig-work
+
+[pack]
+	window = 1
